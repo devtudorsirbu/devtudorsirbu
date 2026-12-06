@@ -1,4 +1,4 @@
-# Tudor-Iulian Sîrbu
+# Tudor SIRBU
 
 Coach for 15+ years and founder of Training for Acro, now building software
 and doing independent AI safety research.
