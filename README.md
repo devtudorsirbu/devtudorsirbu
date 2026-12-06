@@ -1,6 +1,6 @@
 # Tudor Sirbu
 
-Coach for 15+ years and founder of Training for Acro, now building web apps and doing independent AI safety research.
+Coach for 15+ years and founder of Training for Acro, now building web apps with AI coding agents and doing independent AI safety research.
 
 As a coach, I taught skills and gave people the shortcut. Making AI safer lets me help far more people, by shaping the tools they rely on.
 
@@ -17,7 +17,7 @@ No planted instruction succeeded, with or without a "treat tool output as data" 
 
 ## Selected work
 
-**TFA Coaching Platform** (in development) · [Live demo](https://app.trainingforacro.club/demo)
+**Training for Acro (TFA) Platform** (in development) · [Live demo](https://app.trainingforacro.club/demo) · [Showcase](https://github.com/devtudorsirbu/tfa-platform-showcase)
 Invite-only coaching app with a coach dashboard, a client PWA and a public skills assessment. Built with Next.js, Supabase, Convex, Cloudflare Stream, web push, and MCP tools for an AI assistant.
 
 **Client websites**
@@ -26,7 +26,8 @@ Invite-only coaching app with a coach dashboard, a client PWA and a public skill
 
 ## Skills
 
-- **Engineering:** Python, JavaScript/TypeScript, React/Next.js, PHP, SQL/Postgres, Convex, WordPress, Anthropic API, Claude Code
+- **Hands-on:** Claude Code (specifying, directing and reviewing AI coding agents), Anthropic API, WordPress, Convex, HTML
+- **Built with AI agents, which I direct and review:** TypeScript/JavaScript, React/Next.js, Python, PHP, SQL/Postgres
 - **Research:** pre-registered experiments, LLM-judge validation, bootstrap intervals, power simulation
 - **Coaching:** strength and conditioning, acrobatics, hand-balancing
 
@@ -37,4 +38,4 @@ Invite-only coaching app with a coach dashboard, a client PWA and a public skill
 
 ## Contact
 
-[Website](https://tudorsirbu.com) · [LinkedIn](https://linkedin.com/in/tudorsirbu) · [hello@tudorsirbu.com](mailto:hello@tudorsirbu.com)
+[Website](https://dev.tudorsirbu.com/) · [LinkedIn](https://linkedin.com/in/tudorsirbu)
