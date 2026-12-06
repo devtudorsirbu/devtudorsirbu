@@ -1,6 +1,6 @@
 # Tudor Sirbu
 
-Coach for 10+ years and founder of Training for Acro, now building web apps with AI coding agents and doing independent AI safety research.
+Coach for 15+ years and founder of Training for Acro, now building web apps with AI coding agents and doing independent AI safety research.
 
 As a coach, I taught skills and gave people the shortcut. Making AI safer lets me help far more people, by shaping the tools they rely on.
 
